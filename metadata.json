@@ -1,0 +1,8 @@
+{
+  "name": "Aegis AI Gym Trainer",
+  "description": "A comprehensive fitness application featuring a live AI personal trainer that provides real-time feedback on your exercise form, personalized weekly workout plans, an extensive exercise library, and detailed post-workout analysis to guide you on your fitness journey.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
